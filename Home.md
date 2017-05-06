@@ -12,7 +12,7 @@
 * Windows : `pip install pyclt`
 * Linux   : `sudo pip3 install pyclt`
 * Linux   : `sudo pip install pyclt`
-
+###### 您也可以将代码克隆到电脑并使用`python3 setup.py install`来进行安装
 ## 如何使用pyclt?
 
 `clt* [command or text]`
